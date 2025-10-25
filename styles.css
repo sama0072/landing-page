@@ -1,0 +1,151 @@
+body {
+	width: auto;
+	text-align: center;
+	justify-content: center;
+	border-style: solid;
+	border-color: black;
+	border-width: 2px;
+	border-spacing: 2px;
+	font-family: 'Roboto';
+}
+
+.header, .mainheading {
+	display: flex;
+	background-color: #1F2937;
+	justify-content: center;
+	align-items: center;
+}
+
+.header div {
+	margin-right: 50px;
+	margin-top: 10px;
+	color: #F9FAF8;
+}
+
+.secondary {
+	font-size: 18px;
+	color: #E5E7EB;
+}
+
+h1 {
+	font-size: 48px;
+	color: #F9FAF8;
+	font-weight: 900;
+}
+
+.logo {
+	flex: 19 1 0%;
+	text-align: left;
+	margin-left: 50px;
+	font-size: 24px;
+	color: #F9FAF8;
+}
+
+.mainheading div {
+	padding: 10px;
+	gap: 100px;
+	justify-content: space-between;
+	justify-content: center;
+	align-items: center;
+	flex: 1;
+}
+
+.mainheading {
+	padding-bottom: 50px;
+}
+
+.intro {
+	justify-content: center;
+	text-align: center;
+	margin-right: auto;
+	margin-left: 50px;
+}
+
+.imagediv1 {
+	justify-content: center;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: center;
+}
+
+.signupbutton {
+	background-color: #3882F6;
+	width: 50px;
+	justify-content: center;
+	border-radius: 5PX;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.infopic {
+	margin-top: -10px;
+	padding: 20px;
+	border-radius: 50%;
+	margin-bottom: 30px;
+}
+
+h2 {
+	font-size: 36px;
+	color: #1F2937;
+	font-weight: 900;
+}
+
+.quote {
+	background-color: #E5E7EB;
+	line-height: 120%;
+}
+
+.text, .author {
+	margin-left: 300px;
+	margin-right: 300px;
+	font-size: 15px;
+	color: #1F2937;
+	font-weight: 300;
+}
+
+.author {
+	text-align: right;
+	padding-bottom: 50px;
+}
+
+.text {
+	padding-top: 50px;
+}
+
+.call { 
+	display: flex;
+	background-color: blue;
+	justify-content: center;
+	align-items: center;
+	width: 500px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 30px;
+	border-radius: 10px;
+	margin-top: 50px;
+}
+
+.call div {
+	gap: 60px;
+	justify-content: space-between;
+	justify-content: center;
+	align-items: center;
+	padding: 10px;
+}
+
+.signupbutton2 {
+	border-style: solid;
+	border-color: white;
+	border-width: 1px;
+	border-radius: 5px;
+	margin-left: auto;
+	margin-right: 5px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.calltext {
+	flex: 10 1 0%;
+	text-align: left;
+	margin-left: 5px;
+}
